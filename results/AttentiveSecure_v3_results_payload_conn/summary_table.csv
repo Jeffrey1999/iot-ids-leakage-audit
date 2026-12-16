@@ -1,0 +1,3 @@
+﻿,accuracy,macro_precision,macro_recall,macro_f1,weighted_f1,params,ms_per_sample_batched,ms_single_sample,train_seconds,epochs
+Base_MLP,96.21 ± 0.01,89.80 ± 0.02,81.02 ± 0.06,84.60 ± 0.05,95.90 ± 0.01,72591.0,0.0002,0.8716,157.0308,30.0
+Base_RandomForest,95.06 ± 0.00,84.41 ± 0.02,80.88 ± 0.01,82.44 ± 0.01,94.89 ± 0.00,0.0,0.0068,34.6976,83.42,0.0

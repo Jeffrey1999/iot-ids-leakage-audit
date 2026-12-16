@@ -1,0 +1,16 @@
+,Test support,Base_MLP
+Backdoor,4805,95.72
+DDoS_HTTP,9709,75.37
+DDoS_ICMP,13588,99.84
+DDoS_TCP,10012,100.0
+DDoS_UDP,24314,100.0
+Fingerprinting,171,62.62
+MITM,72,100.0
+Normal,272800,97.9
+Password,9987,83.53
+Port_Scanning,3995,91.8
+Ransomware,1938,93.55
+SQL_injection,10165,79.18
+Uploading,7361,73.45
+Vulnerability_scanner,10005,94.94
+XSS,3013,84.4

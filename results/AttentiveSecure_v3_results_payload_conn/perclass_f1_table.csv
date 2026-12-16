@@ -1,0 +1,16 @@
+,Test support,Base_MLP,Base_RandomForest
+Backdoor,5101,96.9,94.04
+DDoS_HTTP,9757,74.8,68.53
+DDoS_ICMP,13589,99.99,99.99
+DDoS_TCP,10013,100.0,100.0
+DDoS_UDP,24314,100.0,100.0
+Fingerprinting,170,0.0,0.0
+MITM,76,100.0,100.0
+Normal,272810,97.89,97.26
+Password,10087,84.25,80.56
+Port_Scanning,3996,91.19,89.93
+Ransomware,2303,91.8,86.59
+SQL_injection,10136,78.87,76.52
+Uploading,7284,73.47,65.37
+Vulnerability_scanner,10045,95.27,95.79
+XSS,3034,84.59,82.1

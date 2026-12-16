@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "iot-ids-leakage-audit: code, splits and models for a leakage audit of IoT intrusion-detection benchmarks and the ConnLite detector"
+authors:
+  - family-names: Asamoah
+    given-names: Jeffrey
+    affiliation: "Kwame Nkrumah University of Science and Technology"
+license: MIT

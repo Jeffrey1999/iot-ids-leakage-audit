@@ -1,0 +1,3 @@
+model,seeds,macro_f1,macro_f1_std,accuracy,weighted_f1,params,size_kb,cpu1_single_ms
+XGBoost,3,74.622,0.015,99.048,98.979,0.0,64821.273,13.391
+Tiny_MLP,3,69.028,0.456,98.756,98.622,9378.0,36.633,0.063

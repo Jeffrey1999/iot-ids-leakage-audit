@@ -107,7 +107,7 @@ def preds(D, m):
         fs = sorted((D / sub).glob(f"pred_{m}_seed*.npy"))
         if fs: return [np.load(f) for f in fs]
     return []
-SH = [("XGB_ctx_K1", "XGBoost, no context"), ("ConnLite_K1", "ConnLite $K$=1, no context"), ("ConnLite_K16", "ConnLite (connection ctx.)"),
+SH = [("XGB_ctx_K1", "XGB-ctx $K$=1, no context"), ("ConnLite_K1", "ConnLite $K$=1, no context"), ("ConnLite_K16", "ConnLite (connection ctx.)"),
       ("XGB_ctx_K16", "XGB-ctx (connection ctx.)"), ("ConnLiteH_K16", "ConnLite-H (+ host-pair ctx.)"), ("XGB_ctxH_K16", "XGB-ctx-H (+ host-pair ctx.)")]
 rows_sh = []
 info = {}
@@ -131,7 +131,7 @@ write("shortcut", "\n".join(L + [r"\bottomrule", r"\end{tabular}"]))
 # ---------- Table: dst_port control (TON) ----------
 nd = res(TON / "connlite_nodport/results.csv"); wd = res(TON / "connlite/results.csv")
 write("nodport", "\n".join([r"\begin{tabular}{lcc}", r"\toprule", r"Model & with dst\_port & without dst\_port \\", r"\midrule"]
-      + [f"{lab} & {cell(wd, m)} & {cell(nd, m)} \\\\" for m, lab in [("XGB_ctx_K1", "XGBoost (no context)"), ("XGB_ctx_K16", "XGB-ctx"),
+      + [f"{lab} & {cell(wd, m)} & {cell(nd, m)} \\\\" for m, lab in [("XGB_ctx_K1", "XGB-ctx ($K$=1, no context)"), ("XGB_ctx_K16", "XGB-ctx"),
                                                                   ("ConnLite_K16", "ConnLite"), ("ConnLiteKD_K16", "ConnLite-KD")]]
       + [r"\bottomrule", r"\end{tabular}"]))
 

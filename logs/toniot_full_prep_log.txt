@@ -1,0 +1,83 @@
+  pass1 Network_dataset_1.csv: 1,000,000 rows (4s)
+  pass1 Network_dataset_2.csv: 1,000,000 rows (8s)
+  pass1 Network_dataset_3.csv: 1,000,000 rows (12s)
+  pass1 Network_dataset_4.csv: 1,000,000 rows (16s)
+  pass1 Network_dataset_5.csv: 1,000,000 rows (19s)
+  pass1 Network_dataset_6.csv: 1,000,000 rows (23s)
+  pass1 Network_dataset_7.csv: 1,000,000 rows (26s)
+  pass1 Network_dataset_8.csv: 1,000,000 rows (30s)
+  pass1 Network_dataset_9.csv: 1,000,000 rows (35s)
+  pass1 Network_dataset_10.csv: 1,000,000 rows (38s)
+  pass1 Network_dataset_11.csv: 1,000,000 rows (43s)
+  pass1 Network_dataset_12.csv: 1,000,000 rows (46s)
+  pass1 Network_dataset_13.csv: 1,000,000 rows (50s)
+  pass1 Network_dataset_14.csv: 1,000,000 rows (55s)
+  pass1 Network_dataset_15.csv: 1,000,000 rows (58s)
+  pass1 Network_dataset_16.csv: 1,000,000 rows (63s)
+  pass1 Network_dataset_17.csv: 1,000,000 rows (65s)
+  pass1 Network_dataset_18.csv: 1,000,000 rows (69s)
+  pass1 Network_dataset_19.csv: 1,000,000 rows (72s)
+  pass1 Network_dataset_20.csv: 1,000,000 rows (75s)
+  pass1 Network_dataset_21.csv: 1,000,000 rows (79s)
+  pass1 Network_dataset_22.csv: 1,000,000 rows (83s)
+  pass1 Network_dataset_23.csv: 339,021 rows (84s)
+total flows: 22,339,021
+y
+scanning      7140161
+ddos          6165008
+dos           3375328
+xss           2108944
+password      1718568
+normal         796380
+backdoor       508116
+injection      452659
+ransomware      72805
+mitm             1052
+connection blocks: 1,295,959 (91s)
+  backdoor     blocks      528 rows    508,324 -> sampled   250,643
+  ddos         blocks   16,183 rows  6,160,528 -> sampled   250,518
+  dos          blocks   96,336 rows  3,428,051 -> sampled   250,026
+  injection    blocks      524 rows    453,668 -> sampled   250,097
+  mitm         blocks      174 rows        597 -> sampled       597
+  normal       blocks   79,800 rows    796,364 -> sampled   250,433
+  password     blocks    1,833 rows  1,722,346 -> sampled   250,851
+  ransomware   blocks      123 rows     72,603 -> sampled    72,603
+  scanning     blocks 1,098,249 rows  7,087,289 -> sampled   250,000
+  xss          blocks    2,209 rows  2,109,251 -> sampled   250,009
+sampled rows: 2,075,777 | blocks 73,650 (381s)
+  pass2 Network_dataset_1.csv: kept 88,881 (389s)
+  pass2 Network_dataset_2.csv: kept 37,098 (396s)
+  pass2 Network_dataset_3.csv: kept 38,303 (407s)
+  pass2 Network_dataset_4.csv: kept 38,278 (417s)
+  pass2 Network_dataset_5.csv: kept 38,757 (425s)
+  pass2 Network_dataset_6.csv: kept 37,022 (436s)
+  pass2 Network_dataset_7.csv: kept 38,683 (443s)
+  pass2 Network_dataset_8.csv: kept 60,603 (453s)
+  pass2 Network_dataset_9.csv: kept 79,005 (464s)
+  pass2 Network_dataset_10.csv: kept 83,066 (473s)
+  pass2 Network_dataset_11.csv: kept 142,230 (484s)
+  pass2 Network_dataset_12.csv: kept 229,753 (491s)
+  pass2 Network_dataset_13.csv: kept 47,959 (503s)
+  pass2 Network_dataset_14.csv: kept 32,042 (513s)
+  pass2 Network_dataset_15.csv: kept 47,130 (524s)
+  pass2 Network_dataset_16.csv: kept 32,234 (536s)
+  pass2 Network_dataset_17.csv: kept 47,181 (543s)
+  pass2 Network_dataset_18.csv: kept 101,307 (553s)
+  pass2 Network_dataset_19.csv: kept 141,792 (562s)
+  pass2 Network_dataset_20.csv: kept 133,727 (572s)
+  pass2 Network_dataset_21.csv: kept 124,777 (584s)
+  pass2 Network_dataset_22.csv: kept 287,634 (594s)
+  pass2 Network_dataset_23.csv: kept 168,315 (597s)
+              Train     Val    Test  Test_novel
+backdoor     174682   25055   51056        1673
+ddos         175123   25175   51513       28330
+dos          172042   24612   49214       44237
+injection    173909   24952   49090       48199
+mitm            309     163     116         113
+normal       174621   24950   50895       28798
+password     175654   24338   50891       34321
+ransomware    49749    8198   14510        4012
+scanning     177743   25619   50842       31766
+xss          175256   25031   50469       40861
+Total       1449088  208093  418596      262310
+features 95 | novel test rows 62.7% | saved D:\codes\NETWORK INTRUSION\PLAYING AROUND\dnn-edge iot\TON_IoT_full_results\split_cache.npz (689s)

@@ -13,3 +13,4 @@ __pycache__/
 *.pyc
 .venv/
 *_log.txt
+!logs/*_log.txt

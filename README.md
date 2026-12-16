@@ -98,6 +98,24 @@ Add `--xgb-gpu` to train XGBoost on the GPU, or `--cpu` to keep PyTorch off it. 
 
 `weights/<dataset>/<Model>_K<K>[_d<width>]_seed<s>.pt` are PyTorch `state_dict`s of the classes defined in `code/run_connlite.py`. Their width is 64 unless `_d<width>` says otherwise. The input is the pre-processed feature matrix produced by the prep step above.
 
+### TON_IoT MITM counts
+
+`logs/toniot_full_prep_log.txt` is the console output of `prep_toniot_full.py`.
+
+- **Line 35** gives the raw class counts over `Network_dataset_1..23`, including **1,052 MITM flows**.
+- **Line 41** gives **597**, the number of flows in connection blocks whose majority label is MITM. Some of those flows belong to other classes.
+- **Line 76** gives the per-split counts (309 / 163 / 116), which add up to **588 MITM flows**.
+
+`python code/count_mitm_blocks.py` needs only `splits/`, not the dataset, and prints:
+
+```
+MITM flows in MITM-majority blocks: 584
+MITM flows in other blocks:         4
+Total MITM flows:                   588
+```
+
+The remaining 464 raw MITM flows (1,052 − 588) are in blocks dominated by other classes that were not sampled.
+
 ## 6. Results
 
 `results/` holds the CSV files behind every number in the paper, at the same relative paths the scripts write to. `results/FINAL_RESULTS.md` collects them in one summary.
